@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Michael Menanno's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 26, Total Commits  (last year) : 6593, Total PRs: 3182, Total Issues: 2351, Contributed to (last year): 21</desc>
+        <desc id="descId">Total Stars Earned: 26, Total Commits  (last year) : 6598, Total PRs: 3187, Total Issues: 2355, Contributed to (last year): 21</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 66.86688949474721;
+        stroke-dashoffset: 66.86688948810715;
       }
     }
   
