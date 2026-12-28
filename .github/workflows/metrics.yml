@@ -13,19 +13,21 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Generate stats card
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
+          core_version: "" # use the renderer locked by the action, not the latest 2.x from npm
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight
           path: profile/stats.svg
           token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Generate top languages card
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
+          core_version: "" # use the renderer locked by the action, not the latest 2.x from npm
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide=html
           path: profile/top-langs.svg
